@@ -20,4 +20,25 @@ Scattered throughout the codebase, these files abstract constants and code confi
 ### 6.  Tools. 
 One-off scripts and helpful bits of code, not a part of the main library or compiled by the build system.  
 
+### 7. Constructs
 All of these components come together in "constructs" which define an application/board pair. Example: "appname{appvar1}_boardname{boardvar1}." Constructs are specified either in a file listing valid constructs to build, or on the command line of configure.py which configures the builder.
+
+
+### File structure:
+Muad-lib
+* configure.py
+* build (structure roughly mirrors source structure)
+* src
+  * apps
+    * appname
+      * configvariant1
+      * configvariant2
+  * common
+  * boards
+    * boardname
+      * configvariant1
+      * configvariant2
+  * platforms
+    * configvariant1
+    * configvariant2
+* tools
